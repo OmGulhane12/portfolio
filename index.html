@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Om Gulhane — Full-Stack Developer</title>
+<meta name="description" content="Portfolio of Om Pramod Gulhane, final-year Computer Engineering student and full-stack developer (Java, React, Node.js, MongoDB, MySQL).">
+<meta property="og:title" content="Om Gulhane — Full-Stack Developer">
+<meta property="og:image" content="assets/om.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f8fb;--card:#fff;--tx:#0f172a;--mu:#5b6578;--bd:#e3e7ef;--ac:#4f46e5;--ac2:#06b6d4;--sh:0 8px 30px rgba(15,23,42,.07)}
+[data-theme=dark]{--bg:#0b1020;--card:#121a30;--tx:#e8ecf6;--mu:#97a2bb;--bd:#222c48;--ac:#7c83ff;--ac2:#22d3ee;--sh:0 8px 30px rgba(0,0,0,.35)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--tx);line-height:1.6;transition:background .3s}
+a{color:inherit;text-decoration:none}.w{max-width:1120px;margin:auto;padding:0 22px}
+section{padding:84px 0}h2{font-size:clamp(1.7rem,3vw,2.3rem);margin:0 0 6px;letter-spacing:-.02em}
+.sub{color:var(--mu);margin:0 0 34px}.eyebrow{color:var(--ac);font-weight:600;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase}
+nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--bd)}
+nav .w{display:flex;align-items:center;gap:18px;height:64px}.logo{font-weight:800;letter-spacing:.04em}.logo b{color:var(--ac)}
+.links{display:flex;gap:16px;margin-left:auto;font-size:.88rem;color:var(--mu)}.links a:hover,.links a.on{color:var(--ac)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:12px;font-weight:600;font-size:.92rem;border:1px solid var(--bd);background:var(--card);cursor:pointer;color:var(--tx);transition:.2s;font-family:inherit}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--sh)}.btn.p{background:linear-gradient(135deg,var(--ac),var(--ac2));color:#fff;border:0}
+.btn.sm{padding:8px 14px;font-size:.82rem}#tg,#mb{padding:8px 11px}#mb{display:none}
+.hero{padding:70px 0 90px;position:relative;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.1;margin:10px 0;letter-spacing:-.03em}
+.grad{background:linear-gradient(135deg,var(--ac),var(--ac2));-webkit-background-clip:text;color:transparent}
+.type{font-size:1.25rem;font-weight:600;min-height:2rem}.type::after{content:"|";margin-left:2px;animation:bl 1s infinite;color:var(--ac)}
+@keyframes bl{50%{opacity:0}}.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.ph{width:min(340px,100%);aspect-ratio:1;border-radius:28px;object-fit:cover;justify-self:center;border:1px solid var(--bd);box-shadow:var(--sh);position:relative}
+.bg{position:absolute;inset:0;z-index:-1;background-image:radial-gradient(var(--bd) 1px,transparent 1px);background-size:26px 26px;mask-image:radial-gradient(ellipse at 60% 30%,#000,transparent 70%)}
+.bg::after{content:"";position:absolute;width:420px;height:420px;right:-80px;top:-100px;background:radial-gradient(circle,var(--ac),transparent 65%);opacity:.18;animation:fl 9s ease-in-out infinite alternate}
+@keyframes fl{to{transform:translate(-60px,50px)}}
+.grid{display:grid;gap:18px}.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:24px;box-shadow:var(--sh);transition:.25s}
+.card:hover{transform:translateY(-4px);border-color:var(--ac)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.tag{font-size:.78rem;padding:4px 11px;border-radius:99px;background:color-mix(in srgb,var(--ac) 11%,transparent);color:var(--ac);font-weight:600}
+.card h3{margin:0 0 6px;font-size:1.1rem}.card p,.card li{color:var(--mu);font-size:.93rem}ul{padding-left:18px;margin:8px 0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}.stat{text-align:center}.stat b{display:block;font-size:2rem;color:var(--ac)}.stat span{font-size:.8rem;color:var(--mu)}
+.tl{border-left:2px solid var(--bd);margin-left:8px;padding-left:26px}.tl .card{position:relative;margin-bottom:18px}.tl .card::before{content:"";position:absolute;left:-35px;top:28px;width:14px;height:14px;border-radius:50%;background:var(--ac);border:3px solid var(--bg)}
+.date{font-size:.82rem;color:var(--ac);font-weight:600}
+.proj{display:grid;grid-template-columns:1fr 1.1fr;gap:26px;margin-bottom:22px;align-items:center}
+.shot{aspect-ratio:16/10;border-radius:14px;border:1px dashed var(--bd);display:grid;place-items:center;color:var(--mu);font-size:.85rem;background:linear-gradient(135deg,color-mix(in srgb,var(--ac) 8%,transparent),color-mix(in srgb,var(--ac2) 8%,transparent))}
+.more{display:none}.more.open{display:block}
+.cert img{width:100%;border-radius:10px;border:1px solid var(--bd);aspect-ratio:4/3;object-fit:cover;object-position:top;background:#000;margin-bottom:12px}
+.nopv{aspect-ratio:4/3;border-radius:10px;border:1px dashed var(--bd);display:grid;place-items:center;color:var(--mu);font-size:.82rem;margin-bottom:12px}
+.feat{background:linear-gradient(135deg,var(--ac),var(--ac2));color:#fff;border:0;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;margin-bottom:18px}
+.feat p,.feat .date{color:#ffffffe0}.feat img{width:100%;border-radius:12px}.big{font-size:3.4rem;font-weight:800;line-height:1}
+form{display:grid;gap:12px}input,textarea{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);font:inherit}
+input:focus,textarea:focus{outline:2px solid var(--ac);outline-offset:1px}#st{font-size:.9rem;min-height:1.3rem}
+.err{color:#e11d48}.ok{color:#059669}.ic{display:flex;gap:10px;align-items:center;color:var(--mu);margin:10px 0}.ic svg{width:18px;height:18px;flex:none}
+footer{border-top:1px solid var(--bd);padding:44px 0 26px}footer .w{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:30px}footer small{color:var(--mu)}footer a:hover{color:var(--ac)}
+.rv{opacity:0;transform:translateY(18px);transition:.6s}.rv.in{opacity:1;transform:none}
+#top{position:fixed;right:20px;bottom:20px;opacity:0;pointer-events:none;transition:.3s}#top.s{opacity:1;pointer-events:auto}
+.pg{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--ac),var(--ac2));z-index:60}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.tab{padding:8px 16px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--mu);font:600 .85rem Inter,sans-serif;cursor:pointer}.tab.on,.tab:hover{color:var(--ac);border-color:var(--ac);background:color-mix(in srgb,var(--ac) 10%,var(--card))}
+.skl{display:grid;grid-template-columns:.8fr 1.2fr;gap:20px;align-items:start}.core{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+.ci{aspect-ratio:1;border-radius:14px;border:1px solid var(--bd);display:grid;place-items:center;text-align:center;font-weight:700;font-size:1.05rem;transition:.2s;padding:6px}.ci small{display:block;font-size:.68rem;color:var(--mu);font-weight:500}.ci:hover{transform:translateY(-3px);border-color:var(--ac)}
+.sr{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--bd)}.sr:last-child{border:0}.sr i{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;font:700 .75rem Inter;font-style:normal;color:#fff;flex:none}.sr b{font-size:.95rem}.sr span{margin-left:auto;font-size:.78rem;color:var(--mu);text-align:right}
+.pc{padding:0;overflow:hidden;display:flex;flex-direction:column}.pc::before{content:"";height:4px;background:linear-gradient(90deg,var(--ac),var(--ac2))}.pb{padding:24px;flex:1}.pic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:1.4rem;background:color-mix(in srgb,var(--ac) 12%,transparent);margin-bottom:12px}
+.lb{font:600 .7rem 'Courier New',monospace;letter-spacing:.14em;color:var(--mu);margin:16px 0 8px;text-transform:uppercase}.fl{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px;list-style:none;padding:0}.fl li::before{content:"✓ ";color:var(--ac)}
+.pf{display:flex;justify-content:space-between;padding:14px 24px;border-top:1px solid var(--bd);font-size:.88rem;font-weight:600}.pf a{color:var(--ac)}.pf a:hover{text-decoration:underline}
+#lbx{position:fixed;inset:0;background:#000d;display:none;place-items:center;z-index:80;padding:20px}#lbx.o{display:grid}#lbx img{max-width:100%;max-height:88vh;border-radius:10px}#lbx button{position:absolute;top:16px;right:16px}
+.lk{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.cert img{cursor:zoom-in}
+@media(max-width:860px){.skl,.fl{grid-template-columns:1fr}}
+@media(max-width:860px){.hero .w,.proj,.feat,footer .w{grid-template-columns:1fr}.g2,.g3{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}
+.links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg);padding:16px 22px;border-bottom:1px solid var(--bd)}.links.open{display:flex}#mb{display:inline-flex;margin-left:auto}.ph{order:-1;width:220px}.nr{margin-left:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="pg" id="pg"></div>
+<div id="lbx"><button class="btn sm" aria-label="Close">✕ Close</button><img alt=""></div>
+<nav><div class="w"><a href="#home" class="logo">OM <b>GULHANE</b></a>
+<div class="links" id="lk"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a></div>
+<a class="btn p sm nr" href="assets/Om_Gulhane_Resume.pdf" download>Resume</a>
+<button class="btn sm" id="tg" aria-label="Toggle theme">◐</button><button class="btn sm" id="mb" aria-label="Menu" aria-expanded="false">☰</button></div></nav>
+
+<header class="hero" id="home"><div class="bg"></div><div class="w"><div>
+<span class="eyebrow">Software Developer · Nagpur, India</span>
+<h1>Hi, I'm <span class="grad">Om Gulhane</span><br>Building Digital Experiences Through Code.</h1>
+<div class="type" id="ty"></div>
+<p style="color:var(--mu);max-width:560px">Final-Year Computer Engineering Student | Full-Stack Developer | Aspiring Software Engineer</p>
+<div class="row"><a class="btn p" href="assets/Om_Gulhane_Resume.pdf" download>Download Resume</a><a class="btn" href="#projects">Explore My Projects</a>
+<a class="btn" href="https://github.com/OmGulhane12" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a><a class="btn" href="https://www.linkedin.com/in/om-gulhane-a56bb6288/" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a></div></div>
+<img class="ph" src="assets/om.jpg" alt="Om Gulhane"></div></header>
+
+<section id="about"><div class="w rv"><span class="eyebrow">About</span><h2>About Me</h2><p class="sub">Computer Engineering student who enjoys building practical, database-backed web apps.</p>
+<div class="grid g2"><div class="card"><p>I am a passionate Computer Engineering student and aspiring Software Developer with hands-on experience in building full-stack web applications. I enjoy solving problems, developing practical solutions, and exploring modern technologies. My experience includes Java, JavaScript, React.js, Node.js, Express.js, SQL, MongoDB, and AWS fundamentals. I am continuously improving my development skills through real-world projects, internships, and technical certifications.</p>
+<p><b style="color:var(--tx)">Career goal:</b> an entry-level Software Developer / Full-Stack Developer role.</p></div>
+<div class="card"><h3>What I work on</h3><div class="tags" style="margin-top:4px"><span class="tag">Full-stack web apps</span><span class="tag">REST APIs</span><span class="tag">Role-based auth</span><span class="tag">Database management</span><span class="tag">Real-time apps</span><span class="tag">Cloud fundamentals</span><span class="tag">Problem solving</span></div>
+<p>B.Tech Computer Engineering, Bajaj Institute of Technology, Wardha (Dr. Babasaheb Ambedkar Technological University). CGPA 7.57/10 up to Semester 6.</p></div></div>
+<div class="card stats"><div class="stat"><b data-n="2">0</b><span>Full-stack projects</span></div><div class="stat"><b data-n="7">0</b><span>Certifications</span></div><div class="stat"><b data-n="96.66" data-d="2">0</b><span>Percentile · Young Turks 2026</span></div><div class="stat"><b data-n="8" data-s="%">0</b><span>Top % · AlgoUniversity ATF 2025</span></div></div></div></section>
+
+<section id="skills"><div class="w rv"><span class="eyebrow">Skills</span><h2>Technical Skills</h2><p class="sub">Technologies I've used in projects and coursework.</p><div class="skl"><div><div class="card"><div class="lb" style="margin-top:0">Core technologies</div><div class="core" id="core"></div></div><div class="card" style="margin-top:18px"><div class="lb" style="margin-top:0">Concepts</div><div class="tags" id="cn"></div></div></div>
+<div class="card"><div class="tabs" id="stabs" role="tablist"></div><div id="sl"></div></div></div></div></section>
+
+<section id="experience"><div class="w rv"><span class="eyebrow">Experience</span><h2>Experience</h2><p class="sub">&nbsp;</p><div class="tl"><div class="card"><span class="date">1 Sep 2026 – 1 Oct 2026</span><h3>MERN Stack Development Intern — SkillFied Mentor</h3>
+<ul><li>Completed a one-month MERN Stack Development internship.</li><li>Worked on login and registration authentication modules.</li><li>Developed project modules involving a blogging platform.</li><li>Learned backend error handling and environment configuration.</li><li>Studied request validation, security middleware, and logging.</li><li>Learned database query safety and performance optimization.</li></ul>
+<a class="btn sm" href="assets/certs/skillfied.jpg" target="_blank" rel="noopener">View Internship Certificate</a></div></div></div></section>
+
+<section id="projects"><div class="w rv"><span class="eyebrow">Projects</span><h2>Featured Projects</h2><p class="sub">Source code on GitHub — <a href="https://github.com/OmGulhane12?tab=repositories" target="_blank" rel="noopener" style="color:var(--ac)">all repositories</a>.</p>
+<div id="pj"></div></div></section>
+
+<section id="certifications"><div class="w rv"><span class="eyebrow">Certifications</span><h2>Certifications</h2><p class="sub">AWS badges verify on Credly.</p><div class="grid g3" id="ct"></div></div></section>
+
+<section id="achievements"><div class="w rv"><span class="eyebrow">Achievements</span><h2>Achievements</h2><p class="sub">&nbsp;</p>
+<div class="card feat"><div><span class="date">19 October 2026 · Certificate of Merit</span><div class="big">96.66<small style="font-size:1.4rem">%ile</small></div><h3 style="font-size:1.4rem;margin:8px 0">Naukri Campus Young Turks 2026</h3><p>Scored 96.66 percentile in India's largest skill contest; skills recognized by participating industry organizations.</p><a class="btn sm" style="background:#fff;color:#111" href="assets/certs/young-turks.jpg" target="_blank" rel="noopener">View Certificate</a></div><img src="assets/certs/young-turks.jpg" alt="Naukri Campus Young Turks 2026 certificate of merit" loading="lazy"></div>
+<div class="grid g2"><div class="card cert"><img data-z="assets/certs/atf2025.jpg" src="assets/certs/atf2025.jpg" loading="lazy" alt="AlgoUniversity Tech Fellowship 2025 certificate"><h3>AlgoUniversity Tech Fellowship 2025</h3><p>Ranked in the top 8% nationwide among 250,000 participants. Qualified Stage 1 and advanced to Stage 2.</p></div>
+<div class="card"><h3>Hackathons, Quizzes & Workshops</h3><ul><li>Adobe University Hackathon — Certificate of Participation, 9 Aug 2026</li><li>Hackoverflow 9.0 — NIT Durgapur · <a style="color:var(--ac)" href="assets/certs/hackoverflow.jpg" target="_blank" rel="noopener">certificate</a></li><li>HACKRONYX 2.0 — St. Vincent Pallotti College, Nagpur · <a style="color:var(--ac)" href="assets/certs/hackronyx.jpg" target="_blank" rel="noopener">certificate</a></li><li>QuantumXpo — RGUKT-IIIT Nuzvid · <a style="color:var(--ac)" href="assets/certs/quantumxpo.pdf" target="_blank" rel="noopener">certificate</a></li><li>TATA Crucible Campus Quiz 2025</li><li>Application Design and Development (ADD) Module 1 — Grade A</li><li>Cyber Security & Ethical Hacking Workshop, Bajaj Institute of Technology</li></ul></div></div></div></section>
+
+<section id="education"><div class="w rv"><span class="eyebrow">Education</span><h2>Education</h2><p class="sub">&nbsp;</p><div class="tl">
+<div class="card"><span class="date">Final year</span><h3>B.Tech — Computer Engineering</h3><p>Bajaj Institute of Technology, Wardha · CGPA 7.57/10 (up to Semester 6)</p></div>
+<div class="card"><h3>Class XII — Science (PCM)</h3><p>School of Scholars, Nagpur · 74.4%</p></div>
+<div class="card"><h3>Class X</h3><p>St. Xavier's High School, Nagpur · 82%</p></div></div></div></section>
+
+<section id="contact"><div class="w rv"><span class="eyebrow">Contact</span><h2>Let's Build Something Great Together.</h2><p class="sub">Open to entry-level Software / Full-Stack Developer roles.</p>
+<div class="grid g2"><div class="card"><div class="ic">✉ <a href="mailto:gulhaneom466@gmail.com">gulhaneom466@gmail.com</a></div><div class="ic">☎ <a href="tel:+917058926812">+91 7058926812</a></div><div class="ic">in <a href="https://www.linkedin.com/in/om-gulhane-a56bb6288/" target="_blank" rel="noopener">LinkedIn</a></div><div class="ic">⌥ <a href="https://github.com/OmGulhane12" target="_blank" rel="noopener">GitHub</a></div></div>
+<form class="card" id="cf" novalidate><input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY"><input type="text" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+<input name="name" placeholder="Name" required maxlength="80"><input name="email" type="email" placeholder="Email" required maxlength="120"><input name="subject" placeholder="Subject" required maxlength="120"><textarea name="message" rows="5" placeholder="Message" required maxlength="2000"></textarea>
+<button class="btn p" id="sb" type="submit">Send Message</button><div id="st" role="status"></div></form></div></div></section>
+
+<footer><div class="w"><div><div class="logo">OM <b>GULHANE</b></div><small>Software and full-stack developer building practical web applications.</small></div>
+<div><b>Navigate</b><br><small><a href="#about">About</a> · <a href="#projects">Projects</a> · <a href="#certifications">Certifications</a> · <a href="#contact">Contact</a></small></div>
+<div><b>Connect</b><br><small><a href="https://github.com/OmGulhane12" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/om-gulhane-a56bb6288/" target="_blank" rel="noopener">LinkedIn</a><br><a href="mailto:gulhaneom466@gmail.com">gulhaneom466@gmail.com</a></small></div></div>
+<div class="w" style="display:block;margin-top:26px"><small>© <span id="yr"></span> Om Pramod Gulhane</small></div></footer>
+<a href="#home" class="btn p sm" id="top" aria-label="Back to top">↑ Top</a>
+
+<script>
+const $=s=>document.querySelector(s),root=document.documentElement;
+const SK={"Languages":[["Java","JV","#e76f00","Core language"],["JavaScript","JS","#ca9a00","Projects & coursework"],["SQL","SQL","#336791","Oracle Academy · MySQL"]],
+"Frontend":[["HTML5","H5","#e44d26","Both projects"],["CSS3","C3","#264de4","Both projects"],["React.js","Re","#0891b2","Skill Exchange Platform"],["Bootstrap","B","#7952b3","Web UI"],["EJS","EJS","#8a9a2a","Healthcare System"]],
+"Backend":[["Node.js","No","#3c873a","Both projects"],["Express.js","Ex","#475569","Both projects"],["REST APIs","API","#4f46e5","SkillFied internship"],["JWT Authentication","JWT","#d63aff","Role-based auth"],["Nodemailer","@","#0ea5e9","Email notifications"],["Socket.IO","IO","#111827","Real-time chat & calls"]],
+"Databases":[["MySQL","My","#00758f","Healthcare System"],["MongoDB","Mo","#13aa52","Skill Exchange Platform"]],
+"Tools":[["Git","Gt","#f1502f","Version control"],["GitHub","GH","#24292f","Repositories"],["VS Code","VS","#0078d4","Daily editor"]],
+"Cloud":[["AWS Cloud Foundations","AWS","#ff9900","AWS Academy badge"],["AWS Cloud Architecting","AWS","#ff9900","AWS Academy badge"],["AWS Cloud Security Foundations","AWS","#ff9900","AWS Academy badge"],["AWS Data Engineering","AWS","#ff9900","AWS Academy badge"]]};
+$('#core').innerHTML=[["React","Frontend"],["JavaScript","Language"],["Node.js","Backend"],["MongoDB","Database"],["MySQL","Database"],["Java","Language"]].map(c=>`<div class="ci"><div>${c[0]}<small>${c[1]}</small></div></div>`).join('');
+$('#cn').innerHTML=["REST API design","Role-based access","Real-time apps","Database design","Authentication","Email automation","Cloud basics","Problem solving"].map(t=>`<span class="tag">${t}</span>`).join('');
+$('#stabs').innerHTML=Object.keys(SK).map((k,i)=>`<button class="tab${i?'':' on'}" data-k="${k}" role="tab">${k}</button>`).join('');
+const showSk=k=>$('#sl').innerHTML=SK[k].map(x=>`<div class="sr"><i style="background:${x[2]}">${x[1]}</i><b>${x[0]}</b><span>${x[3]}</span></div>`).join('');showSk('Languages');
+$('#stabs').onclick=e=>{const b=e.target.closest('.tab');if(!b)return;document.querySelectorAll('#stabs .tab').forEach(t=>t.classList.toggle('on',t===b));showSk(b.dataset.k)};
+const PROJ=[{t:"Digital Healthcare Management System",d:"A full-stack healthcare management platform designed to digitize medical records and simplify appointment coordination, especially for migrant workers.",f:["Admin, Doctor, and Patient roles","Appointment booking and management","Medical record management","Prescription uploads","Automated email notifications using Nodemailer","Admin-managed patient and doctor records"],s:["Node.js","Express.js","MySQL","EJS","JavaScript","Nodemailer"],gh:"https://github.com/OmGulhane12?tab=repositories",live:""},
+{t:"Skill Exchange Platform",d:"A peer-to-peer learning platform that connects people who want to teach and learn different skills.",f:["Role-based authentication","Learner and teacher dashboards","Credit-based session system","Real-time chat and one-to-one calls","Session summaries","Learning roadmap generator"],s:["MongoDB","Express.js","React.js","Node.js","Socket.IO"],gh:"https://github.com/OmGulhane12?tab=repositories",live:""}];
+// TODO: replace each gh with the exact repo URL (e.g. https://github.com/OmGulhane12/<repo>) and set live only if deployed.
+const ICON=["🩺","🤝"],CAT=["Node + SQL","MERN"];
+$('#pj').innerHTML=`<div class="tabs" id="ptabs">${["All",...CAT].map((c,i)=>`<button class="tab${i?'':' on'}" data-c="${c}">${c}</button>`).join('')}</div><div class="grid g2" id="pg2"></div>`;
+const drawP=c=>$('#pg2').innerHTML=PROJ.map((p,i)=>({p,i})).filter(o=>c==='All'||CAT[o.i]===c).map(({p,i})=>`<article class="card pc"><div class="pb"><div class="pic">${ICON[i]}</div><h3 style="font-size:1.25rem">${p.t}</h3><p>${p.d}</p><div class="lb">Features</div><ul class="fl">${p.f.map(x=>`<li>${x}</li>`).join('')}</ul><div class="lb">Tech stack</div><div class="tags" style="margin:0">${p.s.map(t=>`<span class="tag">${t}</span>`).join('')}</div></div><div class="pf"><a href="${p.gh}" target="_blank" rel="noopener">⌥ Source</a>${p.live?`<a href="${p.live}" target="_blank" rel="noopener">Live Demo ↗</a>`:'<span style="color:var(--mu);font-weight:500">Demo: not deployed</span>'}</div></article>`).join('');drawP('All');
+$('#ptabs').onclick=e=>{const b=e.target.closest('.tab');if(!b)return;document.querySelectorAll('#ptabs .tab').forEach(t=>t.classList.toggle('on',t===b));drawP(b.dataset.c)};
+const C=[["AWS Academy Graduate – Cloud Foundations","AWS Academy","9 Sep 2026","aws-foundations","png","https://www.credly.com/go/mLF659vf"],["AWS Academy Graduate – Cloud Architecting","AWS Academy","6 Nov 2026","aws-architecting","png","https://www.credly.com/go/dnzEt88O"],["AWS Academy Graduate – Cloud Security Foundations","AWS Academy","18 Oct 2026","aws-security","png","https://www.credly.com/go/HgFML8ae"],["AWS Academy Graduate – Data Engineering","AWS Academy","30 Oct 2026","aws-data","png","https://www.credly.com/go/REsqxubM"],["JavaScript Essentials 1","Cisco Networking Academy / OpenEDG","18 Oct 2024","js1","png"],["JavaScript Essentials 2","Cisco Networking Academy / OpenEDG","23 Apr 2025","js2","png"],["Database Programming with SQL (English)","Oracle Academy","10 Nov 2025","oracle-sql","png"]];
+$('#ct').innerHTML=C.map(c=>`<div class="card cert"><img loading="lazy" data-z="assets/certs/${c[3]}.${c[4]}" src="assets/certs/${c[3]}.${c[4]}" alt="${c[0]} preview"><h3>${c[0]}</h3><p style="margin:0">${c[1]} · ${c[2]}</p><div class="lk"><a class="btn sm" href="assets/certs/${c[3]}.pdf" target="_blank" rel="noopener">View Certificate</a>${c[5]?`<a class="btn sm" href="${c[5]}" target="_blank" rel="noopener">Verify on Credly</a>`:''}</div></div>`).join('');
+const lbx=$('#lbx');document.addEventListener('click',e=>{const z=e.target.closest('[data-z]');if(z){lbx.querySelector('img').src=z.dataset.z;lbx.classList.add('o')}else if(e.target===lbx||e.target.closest('#lbx button'))lbx.classList.remove('o')});
+addEventListener('keydown',e=>e.key==='Escape'&&lbx.classList.remove('o'));
+// active nav + progress
+const secs=[...document.querySelectorAll('section[id],header[id]')],nl=[...document.querySelectorAll('#lk a')];
+addEventListener('scroll',()=>{$('#pg').style.width=(scrollY/(document.body.scrollHeight-innerHeight)*100)+'%';let cur='home';secs.forEach(s=>{if(s.getBoundingClientRect().top<140)cur=s.id});nl.forEach(a=>a.classList.toggle('on',a.hash==='#'+(cur==='education'?'achievements':cur)))},{passive:true});
+// typing
+const W=["Full-Stack Developer","Software Developer","Java Programmer","Problem Solver"];let wi=0,ci=0,del=0;const ty=$('#ty');
+(function t(){const w=W[wi];ci+=del?-1:1;ty.textContent=w.slice(0,ci);let s=del?35:75;if(!del&&ci===w.length){del=1;s=1400}else if(del&&!ci){del=0;wi=(wi+1)%W.length;s=300}setTimeout(t,s)})();
+// theme
+const th=localStorage.getItem('th')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');root.dataset.theme=th;
+$('#tg').onclick=()=>{const n=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=n;localStorage.setItem('th',n)};
+$('#mb').onclick=()=>{const o=$('#lk').classList.toggle('open');$('#mb').setAttribute('aria-expanded',o)};$('#lk').onclick=()=>$('#lk').classList.remove('open');
+$('#yr').textContent=new Date().getFullYear();
+addEventListener('scroll',()=>$('#top').classList.toggle('s',scrollY>600),{passive:true});
+// reveal + counters
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-n]').forEach(c=>{const n=+c.dataset.n,d=+(c.dataset.d||0),sf=c.dataset.s||'';let k=0;const id=setInterval(()=>{k+=n/40;if(k>=n){k=n;clearInterval(id)}c.textContent=k.toFixed(d)+sf},30)});io.unobserve(e.target)}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+// contact
+$('#cf').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,st=$('#st'),d=Object.fromEntries(new FormData(f));
+const bad=!d.name.trim()||!/^\S+@\S+\.\S+$/.test(d.email)||!d.subject.trim()||d.message.trim().length<10;
+if(bad){st.className='err';st.textContent='Please fill all fields with a valid email and a message of at least 10 characters.';return}
+if(d.access_key.startsWith('YOUR_')){st.className='err';st.innerHTML='Form is not configured yet. Please email <a href="mailto:gulhaneom466@gmail.com" style="text-decoration:underline">gulhaneom466@gmail.com</a> directly.';return}
+$('#sb').disabled=true;st.className='';st.textContent='Sending…';
+try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)});const j=await r.json();
+if(r.ok&&j.success){st.className='ok';st.textContent='Message sent. Thank you — I will reply soon.';f.reset()}else throw 0}
+catch{st.className='err';st.textContent='Could not send the message. Please try again or email me directly.'}$('#sb').disabled=false});
+</script>
+</body></html>
