@@ -5,7 +5,7 @@ Static site (HTML/CSS/JS, no build step).
 1. Resume: `assets/Om_Gulhane_Resume.pdf` (home address removed).
 2. Contact form: create a free key at https://web3forms.com (enter gulhaneom466@gmail.com) and replace `YOUR_WEB3FORMS_ACCESS_KEY` in `index.html`.
 3. In the `PROJ` array in `index.html`, set each project's `gh` to its exact repo URL; add `live` only if deployed.
-4. **Replace `https://YOUR-SITE.vercel.app` with your real site address** in `index.html`, `sitemap.xml` and `robots.txt` (find and replace across all three).
+4. **Replace `https://omgulhaneportofilo.vercel.app` with your real site address** in `index.html`, `sitemap.xml` and `robots.txt` (find and replace across all three).
 
 ## Get found on Google
 1. Deploy, then open https://search.google.com/search-console and add your site as a URL-prefix property. The verification meta tag is already in `index.html`.
